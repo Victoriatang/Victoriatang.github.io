@@ -22,7 +22,7 @@ Experiences
 
 Selected Publications 
 ====== 
-<small>\* Corresponding Author, <sup>†</sup> Equal Contribution </small>
+<small>\* Corresponding Author, <sup>†</sup> Co-first Author </small>
 
 <style>
 .pub{display:flex;gap:1.2em;padding:1em 0;border-bottom:1px solid rgba(128,128,128,.35)}
