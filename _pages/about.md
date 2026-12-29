@@ -22,11 +22,19 @@ Experiences
 
 Selected Publications 
 ====== 
-<small>\* Corresponding Author </small>
+<small>\* Corresponding Author, <sup>†</sup> Equal Contribution </small>
 
 * **SoK: Threshold ECDSA from Theory to Practice**
   * Bowen Jiang, **Guofeng Tang**, Chengru Zhang, Haiyang Xue
   * IEEE S&P 2027 
+
+* **Pacamara: Private and Accountable Decentralized Identity System**
+  * Tian Qiu<sup>†</sup>, **Guofeng Tang**<sup>†</sup>, Yujing Sun, Kwok-Yan Lam
+  * NDSS 2027
+
+* **PATIA: Partially non-interactive Adaptively TS-UF-1 secure Threshold signature with Identifiable Abort from DL**
+  * Yihan Yan, **Guofeng Tang**, Mingqiang Wang, Yang Wang
+  * CT-RSA 2027
 
 * **Towards Practical Iterative Rejection Sampling: A Compact and Efficient Signature over Module Lattices**
   * Yifan Ming, Jipeng Zhang, Zihan Liu, **Guofeng Tang**, Pengfei Chen, Yutao Sun, Si Gao, Cong Zhang, Long Chen
