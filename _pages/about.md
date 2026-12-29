@@ -42,7 +42,7 @@ Selected Publications
 <div class="pub-badge"><span>NDSS&#39;27</span></div>
 <div class="pub-body">
 <div class="pub-title">Pacamara: Private and Accountable Decentralized Identity System</div>
-<div class="pub-authors">Tian Qiu<sup>†</sup>, <b>Guofeng Tang</b><sup>†</sup>, Yujing Sun, Kwok-Yan Lam.</div>
+<div class="pub-authors">Tian Qiu, <b>Guofeng Tang</b><sup>†</sup>, Yujing Sun, Kwok-Yan Lam.</div>
 <div class="pub-venue">Network and Distributed System Security Symposium, NDSS 2027</div>
 </div>
 </div>
