@@ -28,7 +28,7 @@ Selected Publications
 .pub{display:flex;gap:1.2em;padding:1em 0;border-bottom:1px solid rgba(128,128,128,.35)}
 .pub:last-child{border-bottom:none}
 .pub-badge{flex:0 0 7.5em}
-.pub-badge span{display:inline-block;background:#4a5fe0;color:#fff;font-weight:700;font-size:.8em;padding:.15em .7em;border-radius:1em;white-space:nowrap}
+.pub-badge span{font-weight:700;white-space:nowrap}
 .pub-body{flex:1;min-width:0}
 .pub-title{font-weight:700;margin-bottom:.3em}
 .pub-authors{margin-bottom:.3em}
@@ -38,14 +38,6 @@ Selected Publications
 @media (max-width:600px){.pub{flex-direction:column;gap:.4em}}
 </style>
 <div class="pub-list">
-<div class="pub">
-<div class="pub-badge"><span>S&amp;P&#39;27</span></div>
-<div class="pub-body">
-<div class="pub-title">SoK: Threshold ECDSA from Theory to Practice</div>
-<div class="pub-authors">Bowen Jiang, <b>Guofeng Tang</b>, Chengru Zhang, Haiyang Xue.</div>
-<div class="pub-venue">IEEE Symposium on Security and Privacy, S&amp;P 2027</div>
-</div>
-</div>
 <div class="pub">
 <div class="pub-badge"><span>NDSS&#39;27</span></div>
 <div class="pub-body">
@@ -60,6 +52,15 @@ Selected Publications
 <div class="pub-title">PATIA: Partially non-interactive Adaptively TS-UF-1 secure Threshold signature with Identifiable Abort from DL</div>
 <div class="pub-authors">Yihan Yan, <b>Guofeng Tang</b>, Mingqiang Wang, Yang Wang.</div>
 <div class="pub-venue">The Cryptographers’ Track at the RSA Conference, CT-RSA 2027</div>
+</div>
+</div>
+<div class="pub">
+<div class="pub-badge"><span>S&amp;P&#39;27</span></div>
+<div class="pub-body">
+<div class="pub-title">SoK: Threshold ECDSA from Theory to Practice</div>
+<div class="pub-authors">Bowen Jiang, <b>Guofeng Tang</b>, Chengru Zhang, Haiyang Xue.</div>
+<div class="pub-venue">IEEE Symposium on Security and Privacy, S&amp;P 2027</div>
+<div class="pub-links"><a href="https://github.com/SMU-Crypto/tecdsa-lib">Code</a></div>
 </div>
 </div>
 <div class="pub">
