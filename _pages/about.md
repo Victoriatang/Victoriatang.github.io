@@ -25,16 +25,16 @@ Selected Publications
 <small>\* Corresponding Author, <sup>†</sup> Equal Contribution </small>
 
 <style>
-.pub{display:flex;gap:1.2em;padding:1em 0;border-bottom:1px solid #ddd}
+.pub{display:flex;gap:1.2em;padding:1em 0;border-bottom:1px solid rgba(128,128,128,.35)}
 .pub:last-child{border-bottom:none}
 .pub-badge{flex:0 0 7.5em}
 .pub-badge span{display:inline-block;background:#4a5fe0;color:#fff;font-weight:700;font-size:.8em;padding:.15em .7em;border-radius:1em;white-space:nowrap}
 .pub-body{flex:1;min-width:0}
 .pub-title{font-weight:700;margin-bottom:.3em}
 .pub-authors{margin-bottom:.3em}
-.pub-venue{font-style:italic;color:#666}
-.pub-links a{display:inline-block;margin-top:.5em;padding:.15em .7em;background:#f0f0f0;border-radius:.3em;font-size:.85em;text-decoration:none}
-.pub-links a:hover{background:#e2e2e2}
+.pub-venue{font-style:italic;opacity:.75}
+.pub-links a{display:inline-block;margin-top:.5em;padding:.15em .7em;background:rgba(128,128,128,.18);border-radius:.3em;font-size:.85em;text-decoration:none}
+.pub-links a:hover{background:rgba(128,128,128,.32)}
 @media (max-width:600px){.pub{flex-direction:column;gap:.4em}}
 </style>
 <div class="pub-list">
