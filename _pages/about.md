@@ -24,53 +24,42 @@ Selected Publications
 ====== 
 <small>\* Corresponding Author, <sup>†</sup> Equal Contribution </small>
 
-* **SoK: Threshold ECDSA from Theory to Practice**
-  * Bowen Jiang, **Guofeng Tang**, Chengru Zhang, Haiyang Xue
-  * IEEE S&P 2027 
+* [S&P 27] **SoK: Threshold ECDSA from Theory to Practice**<br>
+  Bowen Jiang, **Guofeng Tang**, Chengru Zhang, Haiyang Xue
 
-* **Pacamara: Private and Accountable Decentralized Identity System**
-  * Tian Qiu<sup>†</sup>, **Guofeng Tang**<sup>†</sup>, Yujing Sun, Kwok-Yan Lam
-  * NDSS 2027
+* [NDSS 27] **Pacamara: Private and Accountable Decentralized Identity System**<br>
+  Tian Qiu<sup>†</sup>, **Guofeng Tang**<sup>†</sup>, Yujing Sun, Kwok-Yan Lam
 
-* **PATIA: Partially non-interactive Adaptively TS-UF-1 secure Threshold signature with Identifiable Abort from DL**
-  * Yihan Yan, **Guofeng Tang**, Mingqiang Wang, Yang Wang
-  * CT-RSA 2027
+* [CT-RSA 27] **PATIA: Partially non-interactive Adaptively TS-UF-1 secure Threshold signature with Identifiable Abort from DL**<br>
+  Yihan Yan, **Guofeng Tang**, Mingqiang Wang, Yang Wang
 
-* **Towards Practical Iterative Rejection Sampling: A Compact and Efficient Signature over Module Lattices**
-  * Yifan Ming, Jipeng Zhang, Zihan Liu, **Guofeng Tang**, Pengfei Chen, Yutao Sun, Si Gao, Cong Zhang, Long Chen
-  * ASIACRYPT 2026 [[eprint](https://eprint.iacr.org/2026/1991)]
+* [ASIACRYPT 26] **Towards Practical Iterative Rejection Sampling: A Compact and Efficient Signature over Module Lattices** [[eprint](https://eprint.iacr.org/2026/1991)]<br>
+  Yifan Ming, Jipeng Zhang, Zihan Liu, **Guofeng Tang**, Pengfei Chen, Yutao Sun, Si Gao, Cong Zhang, Long Chen
 
-* **Two-Party BBS+ Signature in Two Passes**
-  * Xiaofei Wu, Tian Qiu, **Guofeng Tang**, Yuqing	Niu, Bowen Jiang, Jun	Zhou, Haiyang	Xue, Guomin	Yang
-  * ESORICS 2026 [[eprint](https://eprint.iacr.org/2026/573)]
+* [ESORICS 26] **Two-Party BBS+ Signature in Two Passes** [[eprint](https://eprint.iacr.org/2026/573)]<br>
+  Xiaofei Wu, Tian Qiu, **Guofeng Tang**, Yuqing	Niu, Bowen Jiang, Jun	Zhou, Haiyang	Xue, Guomin	Yang
     
-* **Robot: Robust Threshold BBS+ in Two Rounds**
-  * **Guofeng Tang**, Tian Qiu, Bowen Jiang, Haiyang Xue, Guomin Yang, Man Ho Au, Robert H. Deng, Kwok-Yan Lam
-  * IEEE S&P 2026 [[eprint](https://eprint.iacr.org/2026/651)]
+* [S&P 26] **Robot: Robust Threshold BBS+ in Two Rounds** [[eprint](https://eprint.iacr.org/2026/651)]<br>
+  **Guofeng Tang**, Tian Qiu, Bowen Jiang, Haiyang Xue, Guomin Yang, Man Ho Au, Robert H. Deng, Kwok-Yan Lam
     
-* **TalonG: Bandwidth-Efficient Two-Round Threshold Signatures from Lattices**
-  * Liming Gao, **Guofeng Tang***, Dingding Jia, Yijian Liu, Bingqian Liu, Xianhui Lu, Kunpeng Wang, Yongjian Yin
-  * EUROCRYPT 2026 [[eprint](https://eprint.iacr.org/2026/303)]
+* [EUROCRYPT 26] **TalonG: Bandwidth-Efficient Two-Round Threshold Signatures from Lattices** [[eprint](https://eprint.iacr.org/2026/303)]<br>
+  Liming Gao, **Guofeng Tang***, Dingding Jia, Yijian Liu, Bingqian Liu, Xianhui Lu, Kunpeng Wang, Yongjian Yin
         
-* **Robust Threshold ECDSA with Online-Friendly Design in Three Rounds**
-  * **Guofeng Tang**, Haiyang Xue
-  * IEEE S&P 2025 [[eprint](https://eprint.iacr.org/2025/910)]
+* [S&P 25] **Robust Threshold ECDSA with Online-Friendly Design in Three Rounds** [[eprint](https://eprint.iacr.org/2025/910)]<br>
+  **Guofeng Tang**, Haiyang Xue
 
-* **Three-Round (Robust) Threshold ECDSA from Threshold CL Encryption**
-  * Bowen Jiang, **Guofeng Tang***, Haiyang Xue
-  * ACISP 2025 [[eprint](https://eprint.iacr.org/2026/190)]
+* [ACISP 25] **Three-Round (Robust) Threshold ECDSA from Threshold CL Encryption** [[eprint](https://eprint.iacr.org/2026/190)]<br>
+  Bowen Jiang, **Guofeng Tang***, Haiyang Xue
 
-* **Batch Range Proof: How to Make Threshold ECDSA More Efficient** 
-  * **Guofeng Tang**, Shuai Han, Li Lin, Changzheng Wei, Ying Yan
-  * ACM CCS 2024 [[eprint](https://eprint.iacr.org/2024/1677)]
+* [CCS 24] **Batch Range Proof: How to Make Threshold ECDSA More Efficient** [[eprint](https://eprint.iacr.org/2024/1677)]<br>
+  **Guofeng Tang**, Shuai Han, Li Lin, Changzheng Wei, Ying Yan
     
-* **Rhombus: Fast Homomorphic Matrix-Vector Multiplication for Secure Two-Party Inference**
-  * Jiaxing He, Kang Yang, **Guofeng Tang**, Zhangjie Huang, Li Lin, Changzheng Wei, Ying Yan
-  * ACM CCS 2024 [[eprint](https://eprint.iacr.org/2024/1611)]
+* [CCS 24] **Rhombus: Fast Homomorphic Matrix-Vector Multiplication for Secure Two-Party Inference** [[eprint](https://eprint.iacr.org/2024/1611)]<br>
+  Jiaxing He, Kang Yang, **Guofeng Tang**, Zhangjie Huang, Li Lin, Changzheng Wei, Ying Yan
     
-* **Efficient Lattice-Based Threshold Signatures with Functional Interchangeability**
-  * **Guofeng Tang**, Bo Pang, Long Chen, Zhenfeng Zhang
-  * IEEE Transactions on Information Forensics and Security - TIFS, 2023 [[eprint](https://eprint.iacr.org/2024/1067)]
+* [TIFS 23] **Efficient Lattice-Based Threshold Signatures with Functional Interchangeability** [[eprint](https://eprint.iacr.org/2024/1067)]<br>
+  **Guofeng Tang**, Bo Pang, Long Chen, Zhenfeng Zhang
+    
     
 [[View Full List](https://victoriatang.github.io/_pages/publications.html)]
 
